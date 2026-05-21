@@ -1,0 +1,28 @@
+def collect_page_info():
+		sp = BeautifulSoup(URL, 'html.parser')
+		sel_container = sp.select('.content')
+	
+		for _ in sel_container:
+			_title = sp.select('.main_menu')
+			_date = sp.select('.list_header')
+		
+			for _ in _title:
+				post_title.append(_.next_element)
+				post_ref_URL.append(_['href'])
+			
+			for _ in _date:
+				_holder = sp.find_all('a', href=True, class_ = 'list_header')
+				_str = _holder
+			
+				_dates = re.findall('[0-9]{4}-[0-9]{2}-[0-9]{2}', str(_str), re.I)
+				_dates = ' \n'.join(_dates)
+			
+				_years = re.findall('[0-9]{4}', str(_str), re.I)
+				_years = ' \n'.join(_years)
+			
+				post_dates = _dates
+				sel_year = _years
+			
+				
+			
+	collect_page_info()

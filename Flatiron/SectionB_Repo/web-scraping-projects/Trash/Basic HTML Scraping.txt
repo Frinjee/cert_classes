@@ -1,0 +1,29 @@
+Basic HTML Scraping
+
+<!DOCTYPE html>
+
+<html lang="en">
+	
+	
+	<head></head>
+	// 	the <head> element is a container for metadata (data about data)
+	// <title> - is required and defines the title of the document (appears in toolbar) - must be text only
+	// - provides a title for the page when added to favorites, displays a title for the page
+	// in search engine results
+	// <style> is used to define style for a SINGLE HTML page
+	// <link> defines the relationship between the current doc and external resource (e.g. <link rel="stylesheet" href="../css/main.css")
+	
+	// <meta> typically used to specify the character set, page description, keywords, author of the document, and viewport settings
+	// <meta charset="UTF-8"> character set used
+	// <meta name="description" content="Personal site"> - description of webpage
+	// <meta name="keywords" content="HTML, CSS, JavaScript"> - keywords for search engines
+	// <meta name="author" content="name"> - author of page
+	// <meta http-equiv="refresh" content="x"> refresh doc every x seconds
+	// <meta name="viewport" content="width=device-width, initial-scale=1.0"> - setting viewport for devices
+
+	<body>
+	
+	</body>
+	
+	
+</html>

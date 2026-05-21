@@ -1,0 +1,127 @@
+post_dates, post_titles, post_ref_URL  = ([]for _ in range(3))
+_str.replace('\'', '')
+_temp = re.findall('([a-zA-Z]+( [a-zA-Z]+)+).*-.*[a-zA-Z]+', str(_str), re.I)
+_temp = re.findall("?:[^\\\\']|\\\\\\\\|\\\\')*", str(_temp), re.I)
+date_pattern = "2022.*2021.*2020.*2019.*2018.*2017"
+#_l.append(date_string)
+#date_ = re.split(r'([0-9]+(-[0-9])', date_)
+#for j in 
+#_temp = set(date_string)
+#_tList = list(sorted(_temp, key = str, reverse = True))
+#_ = str(post_titles)
+#_s = ''.join(_)
+#print(post_dates)
+#print(_dict)
+#_t = set(post_titles)
+#_t = sorted(_t, key = str, reverse = True)
+
+"""def disp_list_as_landing():
+			nonlocal _rList
+			
+			for _ in date_string:
+				_d = str(date_string)
+				date_object = datetime.strptime(_d, '%Y-%m-%d')
+				print(date_object)			
+disp_list_as_landing()"""			
+	
+	
+	
+
+
+	
+What would I like this program to do?
+I would like it to retrieve listings from URL and store the post dates and the related post title [-> add corralating ahref to post page]
+each post will have a title, description, download link for .pcap file(wget cmd), return to main menu option
+Be able to filter posts by year, display a random post option, show all, exit [<- main menu]
+
+
+
+	
+		
+		
+	
+		
+"""
+#trim_dates_to_years()
+#print(post_dates)
+	#print(_s)
+		#print('\n'.join(sorted_lst))
+		
+		#print(_range)
+		#print(_earliest)
+		#print(_years)
+		#i = 0
+		#while (i < len(_lst_set)):
+			#_r[i] = _lst_set[i]
+		#landing_years = '\n'.join(sorted_lst_set)
+		#for id, _ in enumerate(landing_years):
+					#print(f"{id},{_}")
+	    #print(_lst)
+		#_rOpts = list([int(i) for i in _r])
+		#_temp = sorted(_temp, key=float, reverse = True)
+		#_ytemp = list(map(int, _temp))
+		
+		#for _ in _temp:
+			#_ytemp.append(_temp[_])
+		#_lst_set = set(_lst)
+		#_lst_set = sorted(_lst_set, key=float, reverse = True)
+
+		#print(_rOpts)
+"""
+	
+	
+				
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#def post_trailing(PREFIX, post_ref_URL, pref_URL, ref_URL_index):
+	#TODO
+"""def initial_selection(sel_year):
+#print(_dates)
+				#print(sel_year)
+	_i = int(input('Select Exercise: \n1. By Year\n2. Show All\n'))	
+	
+	if _i == 1:
+		print(sel_year)
+	else:#list_comp(sel_year)
+#initial_selection(sel_year)
+		print("failed")
+def list_comp(sel_year):
+	#re_year = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", re.IGNORECASE)
+	_list = []
+	[_list.append(_) for _ in sel_year if _ not in _list]
+def useRegex(input):
+    pattern = re.compile(r"[0-9]+", re.IGNORECASE)
+    return pattern.match(input)
+	- return to set post_ref_URL index when that func is completed
+"""
+#   ref_URL_index = _PLACEHOLDER_
+#	pref_URL = PREFIX + post_ref_URL[ref_URL_index]
+	
+#def main_disp():		
+	# this func will be the main program display	
+
+
+
+
+# collect dates, trim year, title, and correlating link page
+# clean and cat link
+# compare years, arrange items according to year
+# store description of item and pcap file
+# obtain all info when needed
